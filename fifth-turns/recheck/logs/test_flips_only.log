@@ -1,0 +1,21 @@
+00f>007>003 N1=21840 N2=2048 product 4.47283e+07 maxima 12+14=26, T=9
+exact: N=44728320 max 23 : 1 4 19 86 380 1587 6520 25581 94032 314777 920307 2265139 4551816 7305209 9185980 8877245 6412921 3320861 1159871 253388 30790 1762 43 1
+exact number beyond T: 44285333
+stage-1 states needing work: 21840, doing 21840
+finished this time 21840 + earlier 0 = 21840 of 21840
+  d1=0: 1 x, 298265.0 words each, longest word used 9
+  d1=1: 2 x, 163599.0 words each, longest word used 9
+  d1=2: 6 x, 81825.7 words each, longest word used 9
+  d1=3: 24 x, 39491.9 words each, longest word used 9
+  d1=4: 88 x, 15430.7 words each, longest word used 9
+  d1=5: 282 x, 4642.4 words each, longest word used 9
+  d1=6: 893 x, 1170.5 words each, longest word used 9
+  d1=7: 2464 x, 268.9 words each, longest word used 9
+  d1=8: 4789 x, 48.6 words each, longest word used 9
+  d1=9: 6527 x, 4.5 words each, longest word used 9
+  d1=10: 5086 x, 0.0 words each, longest word used 0
+  d1=11: 1547 x, 0.0 words each, longest word used 0
+  d1=12: 131 x, 0.0 words each, longest word used 0
+nodes 3.11e+07
+RESULT T=9: states left 44285333 in 21840 x, 11s
+(21840 per-position lines "  x N d1 D: K left" removed for size)

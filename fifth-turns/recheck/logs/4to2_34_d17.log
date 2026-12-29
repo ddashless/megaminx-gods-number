@@ -1,0 +1,9 @@
+00f>007>003 N1=25945920 N2=2189721600 product 5.68143e+16 maxima 17+21=38, T=34
+stage-1 states needing work: 112, doing 112
+  39/112 x done, 61s, left 0 in 0 x
+  74/112 x done, 121s, left 0 in 0 x
+  111/112 x done, 182s, left 0 in 0 x
+finished this time 112 + earlier 0 = 112 of 112
+  d1=17: 112 x, 47.4 words each, longest word used 18
+nodes 7.31e+04
+RESULT T=34: states left 0 in 0 x, 185s (PARTIAL RUN)

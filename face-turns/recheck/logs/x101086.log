@@ -1,0 +1,19 @@
+0ff>07f>03f N1=129600 N2=208099584 product 2.69697e+13 maxima 9+14=23, T=19
+stage-1 states needing work: 1, doing 1
+  L=9: 18 words, left 8481751, 3s
+  L=10: 2317 words, left 179956, 13s
+  L=11: 167036 words, left 1968, 40s
+  L=12: 8893215 words, left 7, 114s
+  length 13 solves one: left 6, 116s
+  length 13 solves one: left 5, 123s
+  length 13 solves one: left 4, 125s
+  length 13 solves one: left 3, 129s
+  length 13 solves one: left 2, 138s
+  length 13 solves one: left 1, 143s
+  length 13 solves one: left 0, 144s
+  L=13: 140591131 words, left 0, 144s
+  1/1 x done, 144s, left 0 in 0 x
+finished this time 1 + earlier 0 = 1 of 1
+  d1=9: 1 x, 149653717.0 words each, longest word used 13
+nodes 7.46e+08
+RESULT T=19: states left 0 in 0 x, 144s (PARTIAL RUN)

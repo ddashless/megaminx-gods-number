@@ -1,0 +1,87 @@
+part 0 of 8: 1812042 prefix states
+prefix class 10: 10580277 states, next stage at 17 or more: 3 words
+prefix class 11: 3749592 states, next stage at 16 or more: 27998 words
+prefix class 12: 166350 states, next stage at 15 or more: 1755944 words
+prefix class 13: 117 states, next stage at 14 or more: 23152137 words
+target 26, symmetry 1
+not shown within 26: 130; 27:130  time 191s
+130 states over 26
+bursts 4: 0 left  0s
+RESULT 00f->003 within 26: all, 0 left
+part 1 of 8: 1812042 prefix states
+prefix class 10: 10580277 states, next stage at 17 or more: 3 words
+prefix class 11: 3749592 states, next stage at 16 or more: 27998 words
+prefix class 12: 166350 states, next stage at 15 or more: 1755944 words
+prefix class 13: 117 states, next stage at 14 or more: 23152137 words
+target 26, symmetry 1
+not shown within 26: 2552; 27:2552  time 203s
+2552 states over 26
+bursts 4: 4 left 27:4  0s
+bursts 4: 0 left  0s
+RESULT 00f->003 within 26: all, 0 left
+part 2 of 8: 1812042 prefix states
+prefix class 10: 10580277 states, next stage at 17 or more: 3 words
+prefix class 11: 3749592 states, next stage at 16 or more: 27998 words
+prefix class 12: 166350 states, next stage at 15 or more: 1755944 words
+prefix class 13: 117 states, next stage at 14 or more: 23152137 words
+target 26, symmetry 1
+not shown within 26: 63; 27:63  time 208s
+63 states over 26
+bursts 4: 0 left  0s
+RESULT 00f->003 within 26: all, 0 left
+part 3 of 8: 1812042 prefix states
+prefix class 10: 10580277 states, next stage at 17 or more: 3 words
+prefix class 11: 3749592 states, next stage at 16 or more: 27998 words
+prefix class 12: 166350 states, next stage at 15 or more: 1755944 words
+prefix class 13: 117 states, next stage at 14 or more: 23152137 words
+target 26, symmetry 1
+not shown within 26: 89; 27:89  time 193s
+89 states over 26
+bursts 4: 0 left  0s
+RESULT 00f->003 within 26: all, 0 left
+part 4 of 8: 1812042 prefix states
+prefix class 10: 10580277 states, next stage at 17 or more: 3 words
+prefix class 11: 3749592 states, next stage at 16 or more: 27998 words
+prefix class 12: 166350 states, next stage at 15 or more: 1755944 words
+prefix class 13: 117 states, next stage at 14 or more: 23152137 words
+target 26, symmetry 1
+not shown within 26: 299; 27:299  time 187s
+299 states over 26
+bursts 4: 0 left  0s
+RESULT 00f->003 within 26: all, 0 left
+part 5 of 8: 1812042 prefix states
+prefix class 10: 10580277 states, next stage at 17 or more: 3 words
+prefix class 11: 3749592 states, next stage at 16 or more: 27998 words
+prefix class 12: 166350 states, next stage at 15 or more: 1755944 words
+prefix class 13: 117 states, next stage at 14 or more: 23152137 words
+target 26, symmetry 1
+not shown within 26: 588; 27:588  time 183s
+588 states over 26
+bursts 4: 2 left 27:2  0s
+bursts 4: 0 left  0s
+RESULT 00f->003 within 26: all, 0 left
+part 6 of 8: 1812042 prefix states
+prefix class 10: 10580277 states, next stage at 17 or more: 3 words
+prefix class 11: 3749592 states, next stage at 16 or more: 27998 words
+prefix class 12: 166350 states, next stage at 15 or more: 1755944 words
+prefix class 13: 117 states, next stage at 14 or more: 23152137 words
+target 26, symmetry 1
+not shown within 26: 81; 27:81  time 230s
+81 states over 26
+bursts 4: 1 left 27:1  0s
+bursts 4: 0 left  0s
+RESULT 00f->003 within 26: all, 0 left
+part 7 of 8: 1812042 prefix states
+prefix class 10: 10580277 states, next stage at 17 or more: 3 words
+prefix class 11: 3749592 states, next stage at 16 or more: 27998 words
+prefix class 12: 166350 states, next stage at 15 or more: 1755944 words
+prefix class 13: 117 states, next stage at 14 or more: 23152137 words
+target 26, symmetry 1
+not shown within 26: 964; 27:964  time 245s
+964 states over 26
+bursts 4: 14 left 27:14  0s
+bursts 4: 1 left 27:1  0s
+bursts 4: 0 left  0s
+RESULT 00f->003 within 26: all, 0 left
+FINISHED 0_00f_003_26: 8 parts, left over: 0 states
+FINISHED 0_00f_003_26: 8 parts, left over: 0 states

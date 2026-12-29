@@ -1,0 +1,62 @@
+00f>007>003 N1=25945920 N2=2189721600 product 5.68143e+16 maxima 13+17=30, T=26
+stage-1 states needing work: 166350, doing 166350
+  2707/166350 x done, 60s, left 0 in 0 x
+  5483/166350 x done, 120s, left 0 in 0 x
+  8267/166350 x done, 180s, left 0 in 0 x
+  10896/166350 x done, 240s, left 0 in 0 x
+  13609/166350 x done, 300s, left 0 in 0 x
+  16118/166350 x done, 360s, left 0 in 0 x
+  18775/166350 x done, 420s, left 0 in 0 x
+  21381/166350 x done, 480s, left 0 in 0 x
+  24198/166350 x done, 540s, left 0 in 0 x
+  27226/166350 x done, 600s, left 0 in 0 x
+  30208/166350 x done, 660s, left 0 in 0 x
+  33321/166350 x done, 720s, left 0 in 0 x
+  36421/166350 x done, 780s, left 0 in 0 x
+  39357/166350 x done, 840s, left 0 in 0 x
+  42242/166350 x done, 900s, left 0 in 0 x
+  45101/166350 x done, 960s, left 0 in 0 x
+  48103/166350 x done, 1020s, left 0 in 0 x
+  51125/166350 x done, 1080s, left 0 in 0 x
+  54170/166350 x done, 1140s, left 0 in 0 x
+  57242/166350 x done, 1200s, left 0 in 0 x
+  60273/166350 x done, 1260s, left 0 in 0 x
+  63388/166350 x done, 1320s, left 0 in 0 x
+  66485/166350 x done, 1380s, left 0 in 0 x
+  69589/166350 x done, 1440s, left 0 in 0 x
+  72615/166350 x done, 1500s, left 0 in 0 x
+  75611/166350 x done, 1560s, left 0 in 0 x
+  78582/166350 x done, 1620s, left 0 in 0 x
+  81461/166350 x done, 1680s, left 0 in 0 x
+  84434/166350 x done, 1740s, left 0 in 0 x
+  87511/166350 x done, 1800s, left 0 in 0 x
+  90513/166350 x done, 1861s, left 0 in 0 x
+  93501/166350 x done, 1921s, left 0 in 0 x
+  96533/166350 x done, 1981s, left 0 in 0 x
+  99541/166350 x done, 2041s, left 0 in 0 x
+  102516/166350 x done, 2101s, left 0 in 0 x
+  105546/166350 x done, 2161s, left 0 in 0 x
+  108512/166350 x done, 2221s, left 0 in 0 x
+  111533/166350 x done, 2281s, left 0 in 0 x
+  114555/166350 x done, 2341s, left 0 in 0 x
+  117556/166350 x done, 2401s, left 0 in 0 x
+  120561/166350 x done, 2461s, left 0 in 0 x
+  123543/166350 x done, 2521s, left 0 in 0 x
+  126552/166350 x done, 2581s, left 0 in 0 x
+  129479/166350 x done, 2641s, left 0 in 0 x
+  132448/166350 x done, 2701s, left 0 in 0 x
+  135577/166350 x done, 2761s, left 0 in 0 x
+  138618/166350 x done, 2821s, left 0 in 0 x
+  141711/166350 x done, 2881s, left 0 in 0 x
+  144640/166350 x done, 2941s, left 0 in 0 x
+  147494/166350 x done, 3001s, left 0 in 0 x
+  150030/166350 x done, 3061s, left 0 in 0 x
+  152803/166350 x done, 3121s, left 0 in 0 x
+  155766/166350 x done, 3181s, left 0 in 0 x
+  158859/166350 x done, 3241s, left 0 in 0 x
+  162003/166350 x done, 3301s, left 0 in 0 x
+  165147/166350 x done, 3361s, left 0 in 0 x
+finished this time 166350 + earlier 0 = 166350 of 166350
+  d1=12: 166350 x, 8.1 words each, longest word used 13
+nodes 1.47e+07
+RESULT T=26: states left 0 in 0 x, 3383s (PARTIAL RUN)

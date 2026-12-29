@@ -1,0 +1,45 @@
+00f>007>003 N1=25945920 N2=2189721600 product 5.68143e+16 maxima 17+21=38, T=34
+stage-1 states needing work: 1146238, doing 1146238
+  31213/1146238 x done, 60s, left 0 in 0 x
+  62808/1146238 x done, 120s, left 0 in 0 x
+  97168/1146238 x done, 180s, left 0 in 0 x
+  131661/1146238 x done, 240s, left 0 in 0 x
+  167414/1146238 x done, 300s, left 0 in 0 x
+  200143/1146238 x done, 360s, left 0 in 0 x
+  233184/1146238 x done, 420s, left 0 in 0 x
+  264699/1146238 x done, 480s, left 0 in 0 x
+  295570/1146238 x done, 540s, left 0 in 0 x
+  326863/1146238 x done, 600s, left 0 in 0 x
+  357570/1146238 x done, 660s, left 0 in 0 x
+  388877/1146238 x done, 720s, left 0 in 0 x
+  420155/1146238 x done, 780s, left 0 in 0 x
+  449828/1146238 x done, 840s, left 0 in 0 x
+  477857/1146238 x done, 900s, left 0 in 0 x
+  504601/1146238 x done, 960s, left 0 in 0 x
+  532638/1146238 x done, 1020s, left 0 in 0 x
+  562627/1146238 x done, 1080s, left 0 in 0 x
+  591166/1146238 x done, 1140s, left 0 in 0 x
+  619813/1146238 x done, 1200s, left 0 in 0 x
+  648469/1146238 x done, 1260s, left 0 in 0 x
+  676299/1146238 x done, 1320s, left 0 in 0 x
+  702714/1146238 x done, 1380s, left 0 in 0 x
+  728850/1146238 x done, 1440s, left 0 in 0 x
+  755344/1146238 x done, 1500s, left 0 in 0 x
+  782640/1146238 x done, 1560s, left 0 in 0 x
+  809228/1146238 x done, 1620s, left 0 in 0 x
+  837550/1146238 x done, 1680s, left 0 in 0 x
+  864916/1146238 x done, 1740s, left 0 in 0 x
+  892201/1146238 x done, 1800s, left 0 in 0 x
+  919494/1146238 x done, 1860s, left 0 in 0 x
+  946275/1146238 x done, 1920s, left 0 in 0 x
+  972584/1146238 x done, 1980s, left 0 in 0 x
+  998858/1146238 x done, 2040s, left 0 in 0 x
+  1025831/1146238 x done, 2100s, left 0 in 0 x
+  1052677/1146238 x done, 2160s, left 0 in 0 x
+  1077578/1146238 x done, 2220s, left 0 in 0 x
+  1102366/1146238 x done, 2280s, left 0 in 0 x
+  1128630/1146238 x done, 2340s, left 0 in 0 x
+finished this time 1146238 + earlier 0 = 1146238 of 1146238
+  d1=15: 1146238 x, 5.6 words each, longest word used 17
+nodes 8.64e+07
+RESULT T=34: states left 0 in 0 x, 2381s (PARTIAL RUN)

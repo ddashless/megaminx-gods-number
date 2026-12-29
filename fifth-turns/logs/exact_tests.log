@@ -1,0 +1,12 @@
+not shown within 21: 2576865; 22:1314836 23:977848 24:252056 25:30767 26:1355 27:3  time 39s
+1fb,1db,db target 21: exact max 24, deeper than target 984804, listed 4623142, missing 0, listed too low 0, class exact 227168
+not shown within 20: 8732486; 21:3770895 22:3390481 23:1273591 24:265255 25:30906 26:1355 27:3  time 95s
+1fb,1db,db target 20: exact max 24, deeper than target 5884707, listed 15729607, missing 0, listed too low 0, class exact 1500165
+not shown within 17: 31466; 18:21156 19:9527 20:781 21:2  time 2s
+3f7,3f3,3b3 target 17: exact max 18, deeper than target 955, listed 31466, missing 0, listed too low 0, class exact 233
+not shown within 16: 191314; 17:108665 18:67853 19:13954 20:840 21:2  time 5s
+3f7,3f3,3b3 target 16: exact max 18, deeper than target 29191, listed 191314, missing 0, listed too low 0, class exact 8560
+not shown within 15: 712768; 16:333534 17:273055 18:90473 19:14856 20:848 21:2  time 10s
+3f7,3f3,3b3 target 15: exact max 18, deeper than target 258498, listed 712768, missing 0, listed too low 0, class exact 78608
+target 20, symmetry 1
+target 18, symmetry 1

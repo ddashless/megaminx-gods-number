@@ -1,0 +1,20 @@
+== fff,1ff,0ff target 15
+prefix class 7: 2562897 states, next stage at 9 or more: 218 words
+prefix class 8: 2124881 states, next stage at 8 or more: 1577 words
+prefix class 9: 182286 states, next stage at 7 or more: 2708 words
+prefix class 10: 80 states, next stage at 6 or more: 2808 words
+target 15, symmetry 2
+not shown within 15: 18255479; 16:17738482 17:516208 18:789  time 1246s
+18255479 states over 15
+slack 0 via 1ff: 18255479 left 16:18232806 17:22673  168s
+slack 0 via 4ff: 2392979 left 16:2392749 17:230  45s
+slack 0 via 2ff: 1488335 left 16:1488272 17:63  8s
+slack 0 via 8ff: 1099121 left 16:1099098 17:23  6s
+slack 1 via 1ff: 922646 left 16:922646  529s
+slack 1 via 4ff: 62830 left 16:62830  125s
+slack 1 via 2ff: 30515 left 16:30515  19s
+slack 1 via 8ff: 16685 left 16:16685  13s
+slack 2 via 1ff: 418 left 16:418  65s
+slack 2 via 4ff: 18 left 16:18  3s
+slack 2 via 2ff: 8 left 16:8  1s
+slack 2 via 8ff: 0 left  1s

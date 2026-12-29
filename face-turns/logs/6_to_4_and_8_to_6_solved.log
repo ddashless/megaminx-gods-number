@@ -1,0 +1,9 @@
+prefix class 6: 28721 states, next stage at 13 or more: 1607 words
+prefix class 7: 25133 states, next stage at 12 or more: 194942 words
+prefix class 8: 2531 states, next stage at 11 or more: 1044067 words
+target 18, symmetry 1
+not shown within 18: 384546; 19:384545 20:1  time 172s
+384546 states
+solved 380980 of 384546 within 18
+30 states
+solved 25 of 30 within 19

@@ -1,0 +1,8 @@
+03f>01f>00f N1=68400 N2=64157184 product 4.38835e+12 maxima 8+13=21, T=18
+stage-1 states needing work: 56385, doing 56385
+finished this time 56385 + earlier 0 = 56385 of 56385
+  d1=6: 28721 x, 14.8 words each, longest word used 8
+  d1=7: 25133 x, 158.9 words each, longest word used 10
+  d1=8: 2531 x, 1261.2 words each, longest word used 10
+nodes 4.45e+07
+RESULT T=18: states left 0 in 0 x, 310s

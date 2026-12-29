@@ -1,0 +1,79 @@
+part 0 of 4: 22626 prefix states
+prefix class 9: 34991 states, next stage at 19 or more: 163 words
+prefix class 10: 31433 states, next stage at 18 or more: 47049 words
+prefix class 11: 18353 states, next stage at 17 or more: 524011 words
+prefix class 12: 5401 states, next stage at 16 or more: 1809308 words
+prefix class 13: 322 states, next stage at 15 or more: 3277686 words
+prefix class 14: 1 states, next stage at 14 or more: 4094067 words
+target 27, symmetry 1
+not shown within 27: 14080747; 28:13461777 29:615205 30:3765  time 239s
+14080747 states over 27
+bursts 8: 110153 left 28:110138 29:15  236s
+bursts 8: 51169 left 28:51166 29:3  17s
+bursts 8: 29826 left 28:29823 29:3  9s
+bursts 24: 9884 left 28:9884  12s
+bursts 72: 1573 left 28:1573  8s
+bursts 216: 159 left 28:159  3s
+bursts 648: 9 left 28:9  1s
+bursts 1944: 0 left  0s
+RESULT 0ff->03f within 27: all, 0 left
+part 1 of 4: 22625 prefix states
+prefix class 9: 34991 states, next stage at 19 or more: 163 words
+prefix class 10: 31433 states, next stage at 18 or more: 47049 words
+prefix class 11: 18353 states, next stage at 17 or more: 524011 words
+prefix class 12: 5401 states, next stage at 16 or more: 1809308 words
+prefix class 13: 322 states, next stage at 15 or more: 3277686 words
+prefix class 14: 1 states, next stage at 14 or more: 4094067 words
+target 27, symmetry 1
+not shown within 27: 15998109; 28:15408781 29:586694 30:2634  time 254s
+15998109 states over 27
+bursts 8: 129259 left 28:129242 29:17  250s
+bursts 8: 61062 left 28:61057 29:5  21s
+bursts 8: 35993 left 28:35993  12s
+bursts 24: 12485 left 28:12485  15s
+bursts 72: 2267 left 28:2267  13s
+bursts 216: 238 left 28:238  6s
+bursts 648: 18 left 28:18  1s
+bursts 1944: 1 left 28:1  0s
+bursts 5832: 0 left  0s
+RESULT 0ff->03f within 27: all, 0 left
+part 2 of 4: 22625 prefix states
+prefix class 9: 34991 states, next stage at 19 or more: 163 words
+prefix class 10: 31433 states, next stage at 18 or more: 47049 words
+prefix class 11: 18353 states, next stage at 17 or more: 524011 words
+prefix class 12: 5401 states, next stage at 16 or more: 1809308 words
+prefix class 13: 322 states, next stage at 15 or more: 3277686 words
+prefix class 14: 1 states, next stage at 14 or more: 4094067 words
+target 27, symmetry 1
+not shown within 27: 15691660; 28:14855853 29:828609 30:7197 31:1  time 300s
+15691660 states over 27
+bursts 8: 112646 left 28:112616 29:30  301s
+bursts 8: 52278 left 28:52273 29:5  17s
+bursts 8: 30464 left 28:30463 29:1  9s
+bursts 24: 10022 left 28:10022  12s
+bursts 72: 1655 left 28:1655  9s
+bursts 216: 168 left 28:168  3s
+bursts 648: 15 left 28:15  1s
+bursts 1944: 1 left 28:1  0s
+bursts 5832: 0 left  0s
+RESULT 0ff->03f within 27: all, 0 left
+part 3 of 4: 22625 prefix states
+prefix class 9: 34991 states, next stage at 19 or more: 163 words
+prefix class 10: 31433 states, next stage at 18 or more: 47049 words
+prefix class 11: 18353 states, next stage at 17 or more: 524011 words
+prefix class 12: 5401 states, next stage at 16 or more: 1809308 words
+prefix class 13: 322 states, next stage at 15 or more: 3277686 words
+prefix class 14: 1 states, next stage at 14 or more: 4094067 words
+target 27, symmetry 1
+not shown within 27: 14061004; 28:13607879 29:451968 30:1157  time 212s
+14061004 states over 27
+bursts 8: 112539 left 28:112514 29:25  229s
+bursts 8: 53310 left 28:53307 29:3  20s
+bursts 8: 31263 left 28:31262 29:1  12s
+bursts 24: 10733 left 28:10733  12s
+bursts 72: 1974 left 28:1974  9s
+bursts 216: 196 left 28:196  4s
+bursts 648: 15 left 28:15  1s
+bursts 1944: 0 left  0s
+RESULT 0ff->03f within 27: all, 0 left
+FINISHED 1_0ff_03f_27: 4 parts, left over: 0 states

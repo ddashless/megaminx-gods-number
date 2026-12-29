@@ -1,0 +1,18 @@
+fff>1ff>0ff N1=11692800 N2=160056 product 1.8715e+12 maxima 13+14=27, T=22
+stage-1 states needing work: 9595726, doing 9595726
+  1111100/9595726 x done, 60s, left 0 in 0 x
+  2222381/9595726 x done, 120s, left 0 in 0 x
+  3279656/9595726 x done, 180s, left 0 in 0 x
+  4377917/9595726 x done, 240s, left 0 in 0 x
+  5475156/9595726 x done, 300s, left 0 in 0 x
+  6567549/9595726 x done, 360s, left 0 in 0 x
+  7707171/9595726 x done, 420s, left 0 in 0 x
+  8822819/9595726 x done, 480s, left 0 in 0 x
+finished this time 9595726 + earlier 0 = 9595726 of 9595726
+  d1=9: 3218354 x, 8.4 words each, longest word used 12
+  d1=10: 3687672 x, 26.9 words each, longest word used 13
+  d1=11: 2193781 x, 221.5 words each, longest word used 14
+  d1=12: 480087 x, 1295.3 words each, longest word used 15
+  d1=13: 15832 x, 4027.8 words each, longest word used 15
+nodes 1.04e+10
+RESULT T=22: states left 0 in 0 x, 522s

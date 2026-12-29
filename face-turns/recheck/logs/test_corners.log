@@ -1,0 +1,15 @@
+00f>007>003 N1=25945920 N2=30 product 7.78378e+08 maxima 13+3=16, T=8
+exact: N=778377600 max 14 : 1 8 57 440 3646 30582 246394 1835395 12187097 65756722 227855722 335056645 129413335 5988374 3182
+exact number beyond T: 764073980
+stage-1 states needing work: 25930933, doing 25930933
+finished this time 25930933 + earlier 0 = 25930933 of 25930933
+  d1=6: 89562 x, 170.3 words each, longest word used 8
+  d1=7: 545812 x, 30.4 words each, longest word used 8
+  d1=8: 2657519 x, 2.4 words each, longest word used 8
+  d1=9: 8141704 x, 0.0 words each, longest word used 0
+  d1=10: 10580277 x, 0.0 words each, longest word used 0
+  d1=11: 3749592 x, 0.0 words each, longest word used 0
+  d1=12: 166350 x, 0.0 words each, longest word used 0
+  d1=13: 117 x, 0.0 words each, longest word used 0
+nodes 2.42e+08
+RESULT T=8: states left 764073980 in 25914271 x, 18s

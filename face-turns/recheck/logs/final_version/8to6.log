@@ -1,0 +1,80 @@
+0ff>07f>03f N1=129600 N2=208099584 product 2.69697e+13 maxima 9+14=23, T=19
+stage-1 states needing work: 114202, doing 114202
+  1698/114202 x done, 60s, left 0 in 0 x
+  2934/114202 x done, 120s, left 0 in 0 x
+  4467/114202 x done, 180s, left 0 in 0 x
+  5653/114202 x done, 241s, left 0 in 0 x
+  6646/114202 x done, 301s, left 0 in 0 x
+  x 101086 d1 9: 3 left, nodes 4e+08, STOPPED BY NODE CAP
+  7434/114202 x done, 361s, left 3 in 1 x
+  8330/114202 x done, 422s, left 3 in 1 x
+  9182/114202 x done, 483s, left 3 in 1 x
+  10163/114202 x done, 543s, left 3 in 1 x
+  10881/114202 x done, 603s, left 3 in 1 x
+  11808/114202 x done, 663s, left 3 in 1 x
+  12613/114202 x done, 723s, left 3 in 1 x
+  13504/114202 x done, 784s, left 3 in 1 x
+  14565/114202 x done, 845s, left 3 in 1 x
+  15469/114202 x done, 905s, left 3 in 1 x
+  16254/114202 x done, 965s, left 3 in 1 x
+  17082/114202 x done, 1026s, left 3 in 1 x
+  18176/114202 x done, 1086s, left 3 in 1 x
+  19408/114202 x done, 1146s, left 3 in 1 x
+  21616/114202 x done, 1206s, left 3 in 1 x
+  23930/114202 x done, 1266s, left 3 in 1 x
+  25827/114202 x done, 1327s, left 3 in 1 x
+  27168/114202 x done, 1388s, left 3 in 1 x
+  29015/114202 x done, 1448s, left 3 in 1 x
+  31354/114202 x done, 1508s, left 3 in 1 x
+  33041/114202 x done, 1569s, left 3 in 1 x
+  35293/114202 x done, 1629s, left 3 in 1 x
+  37253/114202 x done, 1689s, left 3 in 1 x
+  39118/114202 x done, 1749s, left 3 in 1 x
+  41485/114202 x done, 1809s, left 3 in 1 x
+  43609/114202 x done, 1869s, left 3 in 1 x
+  45641/114202 x done, 1929s, left 3 in 1 x
+  47968/114202 x done, 1989s, left 3 in 1 x
+  49850/114202 x done, 2049s, left 3 in 1 x
+  51736/114202 x done, 2110s, left 3 in 1 x
+  53200/114202 x done, 2170s, left 3 in 1 x
+  54912/114202 x done, 2230s, left 3 in 1 x
+  x 101087 d1 9: 2 left, nodes 4e+08, STOPPED BY NODE CAP
+  56755/114202 x done, 2290s, left 5 in 2 x
+  58919/114202 x done, 2350s, left 5 in 2 x
+  60581/114202 x done, 2410s, left 5 in 2 x
+  62986/114202 x done, 2470s, left 5 in 2 x
+  64963/114202 x done, 2531s, left 5 in 2 x
+  66747/114202 x done, 2591s, left 5 in 2 x
+  68618/114202 x done, 2651s, left 5 in 2 x
+  70955/114202 x done, 2711s, left 5 in 2 x
+  72686/114202 x done, 2772s, left 5 in 2 x
+  74722/114202 x done, 2832s, left 5 in 2 x
+  76547/114202 x done, 2892s, left 5 in 2 x
+  78799/114202 x done, 2952s, left 5 in 2 x
+  80410/114202 x done, 3012s, left 5 in 2 x
+  82949/114202 x done, 3073s, left 5 in 2 x
+  84521/114202 x done, 3133s, left 5 in 2 x
+  86946/114202 x done, 3193s, left 5 in 2 x
+  89171/114202 x done, 3253s, left 5 in 2 x
+  91326/114202 x done, 3313s, left 5 in 2 x
+  93247/114202 x done, 3373s, left 5 in 2 x
+  94813/114202 x done, 3433s, left 5 in 2 x
+  96445/114202 x done, 3493s, left 5 in 2 x
+  98545/114202 x done, 3554s, left 5 in 2 x
+  x 123927 d1 9: 1 left, nodes 4e+08, STOPPED BY NODE CAP
+  99768/114202 x done, 3614s, left 6 in 3 x
+  101553/114202 x done, 3674s, left 6 in 3 x
+  103721/114202 x done, 3735s, left 6 in 3 x
+  105849/114202 x done, 3795s, left 6 in 3 x
+  107925/114202 x done, 3855s, left 6 in 3 x
+  109909/114202 x done, 3915s, left 6 in 3 x
+  111697/114202 x done, 3975s, left 6 in 3 x
+  x 82943 d1 8: 1 left, nodes 4e+08, STOPPED BY NODE CAP
+  113784/114202 x done, 4035s, left 7 in 4 x
+finished this time 114202 + earlier 0 = 114202 of 114202
+  d1=6: 41955 x, 12.4 words each, longest word used 8
+  d1=7: 52747 x, 1461.8 words each, longest word used 11
+  d1=8: 18659 x, 64137.2 words each, longest word used 13
+  d1=9: 841 x, 1180403.1 words each, longest word used 13
+nodes 1.14e+10
+RESULT T=19: states left 7 in 4 x, 4049s

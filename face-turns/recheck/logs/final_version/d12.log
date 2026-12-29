@@ -1,0 +1,53 @@
+00f>007>003 N1=25945920 N2=2189721600 product 5.68143e+16 maxima 13+17=30, T=26
+stage-1 states needing work: 166350, doing 166350
+  3640/166350 x done, 60s, left 0 in 0 x
+  7387/166350 x done, 120s, left 0 in 0 x
+  11026/166350 x done, 180s, left 0 in 0 x
+  14758/166350 x done, 240s, left 0 in 0 x
+  18590/166350 x done, 300s, left 0 in 0 x
+  22321/166350 x done, 360s, left 0 in 0 x
+  25962/166350 x done, 420s, left 0 in 0 x
+  29575/166350 x done, 480s, left 0 in 0 x
+  33209/166350 x done, 540s, left 0 in 0 x
+  36936/166350 x done, 600s, left 0 in 0 x
+  40716/166350 x done, 660s, left 0 in 0 x
+  44468/166350 x done, 720s, left 0 in 0 x
+  48337/166350 x done, 780s, left 0 in 0 x
+  52142/166350 x done, 840s, left 0 in 0 x
+  56036/166350 x done, 900s, left 0 in 0 x
+  59907/166350 x done, 960s, left 0 in 0 x
+  63866/166350 x done, 1020s, left 0 in 0 x
+  67585/166350 x done, 1080s, left 0 in 0 x
+  71466/166350 x done, 1140s, left 0 in 0 x
+  75253/166350 x done, 1200s, left 0 in 0 x
+  79008/166350 x done, 1260s, left 0 in 0 x
+  82479/166350 x done, 1320s, left 0 in 0 x
+  86146/166350 x done, 1380s, left 0 in 0 x
+  89781/166350 x done, 1440s, left 0 in 0 x
+  93228/166350 x done, 1500s, left 0 in 0 x
+  96675/166350 x done, 1560s, left 0 in 0 x
+  99927/166350 x done, 1620s, left 0 in 0 x
+  103315/166350 x done, 1680s, left 0 in 0 x
+  106451/166350 x done, 1740s, left 0 in 0 x
+  109848/166350 x done, 1800s, left 0 in 0 x
+  113046/166350 x done, 1860s, left 0 in 0 x
+  116187/166350 x done, 1920s, left 0 in 0 x
+  119488/166350 x done, 1980s, left 0 in 0 x
+  122813/166350 x done, 2040s, left 0 in 0 x
+  125921/166350 x done, 2100s, left 0 in 0 x
+  129414/166350 x done, 2160s, left 0 in 0 x
+  132703/166350 x done, 2220s, left 0 in 0 x
+  136322/166350 x done, 2280s, left 0 in 0 x
+  140084/166350 x done, 2340s, left 0 in 0 x
+  143817/166350 x done, 2400s, left 0 in 0 x
+  146640/166350 x done, 2460s, left 0 in 0 x
+  148402/166350 x done, 2521s, left 0 in 0 x
+  151284/166350 x done, 2581s, left 0 in 0 x
+  155188/166350 x done, 2641s, left 0 in 0 x
+  158831/166350 x done, 2701s, left 0 in 0 x
+  162620/166350 x done, 2761s, left 0 in 0 x
+  166194/166350 x done, 2821s, left 0 in 0 x
+finished this time 166350 + earlier 0 = 166350 of 166350
+  d1=12: 166350 x, 8.1 words each, longest word used 13
+nodes 1.47e+07
+RESULT T=26: states left 0 in 0 x, 2823s (PARTIAL RUN)

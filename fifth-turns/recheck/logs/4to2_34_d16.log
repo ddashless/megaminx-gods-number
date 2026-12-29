@@ -1,0 +1,51 @@
+00f>007>003 N1=25945920 N2=2189721600 product 5.68143e+16 maxima 17+21=38, T=34
+stage-1 states needing work: 44378, doing 44378
+  1030/44378 x done, 60s, left 0 in 0 x
+  2103/44378 x done, 120s, left 0 in 0 x
+  3200/44378 x done, 180s, left 0 in 0 x
+  4302/44378 x done, 240s, left 0 in 0 x
+  5454/44378 x done, 300s, left 0 in 0 x
+  6585/44378 x done, 360s, left 0 in 0 x
+  7751/44378 x done, 420s, left 0 in 0 x
+  8911/44378 x done, 480s, left 0 in 0 x
+  10085/44378 x done, 540s, left 0 in 0 x
+00f>007>003 N1=25945920 N2=2189721600 product 5.68143e+16 maxima 17+21=38, T=34
+stage-1 states needing work: 44378, doing 44378
+resumed: 10085 already finished
+  1008/44378 x done, 60s, left 0 in 0 x
+  2025/44378 x done, 120s, left 0 in 0 x
+  3039/44378 x done, 180s, left 0 in 0 x
+  4055/44378 x done, 240s, left 0 in 0 x
+  5067/44378 x done, 300s, left 0 in 0 x
+  6055/44378 x done, 360s, left 0 in 0 x
+  7077/44378 x done, 420s, left 0 in 0 x
+  8124/44378 x done, 480s, left 0 in 0 x
+  9124/44378 x done, 540s, left 0 in 0 x
+  10154/44378 x done, 600s, left 0 in 0 x
+  11167/44378 x done, 660s, left 0 in 0 x
+  12159/44378 x done, 720s, left 0 in 0 x
+  13126/44378 x done, 780s, left 0 in 0 x
+  14139/44378 x done, 840s, left 0 in 0 x
+  15147/44378 x done, 900s, left 0 in 0 x
+  16131/44378 x done, 961s, left 0 in 0 x
+  17131/44378 x done, 1021s, left 0 in 0 x
+  18117/44378 x done, 1081s, left 0 in 0 x
+  19132/44378 x done, 1141s, left 0 in 0 x
+  20135/44378 x done, 1201s, left 0 in 0 x
+  21178/44378 x done, 1261s, left 0 in 0 x
+  22244/44378 x done, 1321s, left 0 in 0 x
+  23276/44378 x done, 1381s, left 0 in 0 x
+  24294/44378 x done, 1441s, left 0 in 0 x
+  25301/44378 x done, 1501s, left 0 in 0 x
+  26314/44378 x done, 1561s, left 0 in 0 x
+  27348/44378 x done, 1621s, left 0 in 0 x
+  28419/44378 x done, 1681s, left 0 in 0 x
+  29481/44378 x done, 1741s, left 0 in 0 x
+  30538/44378 x done, 1801s, left 0 in 0 x
+  31569/44378 x done, 1862s, left 0 in 0 x
+  32591/44378 x done, 1922s, left 0 in 0 x
+  33611/44378 x done, 1982s, left 0 in 0 x
+finished this time 34293 + earlier 10085 = 44378 of 44378
+  d1=16: 34293 x, 14.3 words each, longest word used 18
+nodes 6.78e+06
+RESULT T=34: states left 0 in 0 x, 2020s (PARTIAL RUN)

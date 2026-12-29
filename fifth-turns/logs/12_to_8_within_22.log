@@ -1,0 +1,62 @@
+part 0 of 4: 1199550 prefix states
+prefix class 9: 1609252 states, next stage at 14 or more: 10 words
+prefix class 10: 1843940 states, next stage at 13 or more: 188 words
+prefix class 11: 1096991 states, next stage at 12 or more: 804 words
+prefix class 12: 240093 states, next stage at 11 or more: 1741 words
+prefix class 13: 7923 states, next stage at 10 or more: 2441 words
+target 22, symmetry 2
+not shown within 22: 1057043; 23:1008385 24:47969 25:689  time 110s
+1057043 states over 22
+bursts 16: 396 left 23:396  20s
+bursts 16: 143 left 23:143  0s
+bursts 16: 62 left 23:62  0s
+bursts 48: 13 left 23:13  0s
+bursts 144: 1 left 23:1  0s
+bursts 432: 0 left  0s
+RESULT fff->0ff within 22: all, 0 left
+part 1 of 4: 1199550 prefix states
+prefix class 9: 1609252 states, next stage at 14 or more: 10 words
+prefix class 10: 1843940 states, next stage at 13 or more: 188 words
+prefix class 11: 1096991 states, next stage at 12 or more: 804 words
+prefix class 12: 240093 states, next stage at 11 or more: 1741 words
+prefix class 13: 7923 states, next stage at 10 or more: 2441 words
+target 22, symmetry 2
+not shown within 22: 1073811; 23:1020084 24:52740 25:986 26:1  time 111s
+1073811 states over 22
+bursts 16: 378 left 23:378  19s
+bursts 16: 127 left 23:127  0s
+bursts 16: 70 left 23:70  0s
+bursts 48: 18 left 23:18  0s
+bursts 144: 0 left  0s
+RESULT fff->0ff within 22: all, 0 left
+part 2 of 4: 1199550 prefix states
+prefix class 9: 1609252 states, next stage at 14 or more: 10 words
+prefix class 10: 1843940 states, next stage at 13 or more: 188 words
+prefix class 11: 1096991 states, next stage at 12 or more: 804 words
+prefix class 12: 240093 states, next stage at 11 or more: 1741 words
+prefix class 13: 7923 states, next stage at 10 or more: 2441 words
+target 22, symmetry 2
+not shown within 22: 1084916; 23:1029454 24:54721 25:741  time 167s
+1084916 states over 22
+bursts 16: 386 left 23:386  26s
+bursts 16: 131 left 23:131  0s
+bursts 16: 59 left 23:59  0s
+bursts 48: 7 left 23:7  0s
+bursts 144: 0 left  0s
+RESULT fff->0ff within 22: all, 0 left
+part 3 of 4: 1199549 prefix states
+prefix class 9: 1609252 states, next stage at 14 or more: 10 words
+prefix class 10: 1843940 states, next stage at 13 or more: 188 words
+prefix class 11: 1096991 states, next stage at 12 or more: 804 words
+prefix class 12: 240093 states, next stage at 11 or more: 1741 words
+prefix class 13: 7923 states, next stage at 10 or more: 2441 words
+target 22, symmetry 2
+not shown within 22: 1093900; 23:1036940 24:56006 25:954  time 168s
+1093900 states over 22
+bursts 16: 375 left 23:375  39s
+bursts 16: 111 left 23:111  0s
+bursts 16: 56 left 23:56  0s
+bursts 48: 6 left 23:6  0s
+bursts 144: 0 left  0s
+RESULT fff->0ff within 22: all, 0 left
+FINISHED 1_fff_0ff_22: 4 parts, left over: 0 states

@@ -1,0 +1,18 @@
+03f>01f>00f N1=68400 N2=64157184 product 4.38835e+12 maxima 8+13=21, T=18
+stage-1 states needing work: 56385, doing 56385
+  4480/56385 x done, 60s, left 0 in 0 x
+  8980/56385 x done, 120s, left 0 in 0 x
+  13592/56385 x done, 180s, left 0 in 0 x
+  18199/56385 x done, 240s, left 0 in 0 x
+  22802/56385 x done, 300s, left 0 in 0 x
+  27384/56385 x done, 360s, left 0 in 0 x
+  32185/56385 x done, 421s, left 0 in 0 x
+  36710/56385 x done, 481s, left 0 in 0 x
+  41036/56385 x done, 541s, left 0 in 0 x
+  46719/56385 x done, 601s, left 0 in 0 x
+  56006/56385 x done, 661s, left 0 in 0 x
+  d1=6: 28721 x, 14.8 words each, longest word used 8
+  d1=7: 25133 x, 158.9 words each, longest word used 10
+  d1=8: 2531 x, 1261.2 words each, longest word used 10
+nodes 4.45e+07
+RESULT T=18: states left 0 in 0 x, 663s

@@ -1,0 +1,30 @@
+41305243 states over 19
+slack 0 ways 100 via 07f: 41305243 left 20:41186346 21:118876 22:21  263s
+slack 0 ways 100 via 0bf: 4868097 left 20:4866130 21:1967  95s
+slack 1 ways 100 via 07f: 4868097 left 20:4866130 21:1967  184s
+slack 1 ways 100 via 0bf: 1940755 left 20:1940286 21:469  108s
+slack 2 ways 100 via 07f: 1858780 left 20:1858313 21:467  69s
+slack 2 ways 100 via 0bf: 1807193 left 20:1806732 21:461  67s
+slack 3 ways 100 via 07f: 1804003 left 20:1803542 21:461  53s
+slack 3 ways 100 via 0bf: 1802782 left 20:1802321 21:461  66s
+slack 0 ways 3000 via 07f: 1802782 left 20:1802321 21:461  27s
+slack 0 ways 3000 via 0bf: 1792934 left 20:1792473 21:461  25s
+slack 1 ways 3000 via 07f: 1780896 left 20:1780895 21:1  736s
+slack 1 ways 3000 via 0bf: 235193 left 20:235193  356s
+slack 2 ways 3000 via 07f: 155142 left 20:155142  180s
+slack 2 ways 3000 via 0bf: 104726 left 20:104726  137s
+slack 3 ways 3000 via 07f: 103111 left 20:103111  108s
+slack 3 ways 3000 via 0bf: 101381 left 20:101381  94s
+slack 0 ways 100000 via 07f: 101381 left 20:101381  1s
+slack 0 ways 100000 via 0bf: 101381 left 20:101381  1s
+slack 1 ways 100000 via 07f: 72025 left 20:72025  69s
+slack 1 ways 100000 via 0bf: 53561 left 20:53561  45s
+slack 2 ways 100000 via 07f: 4535 left 20:4535  315s
+slack 2 ways 100000 via 0bf: 550 left 20:550  32s
+slack 3 ways 100000 via 07f: 457 left 20:457  14s
+slack 3 ways 100000 via 0bf: 393 left 20:393  11s
+slack 3 ways 3000000 via 07f: 77 left 20:77  171s
+slack 3 ways 3000000 via 0bf: 30 left 20:30  109s
+RESULT 0ff->03f within 19: NOT all, 30 left
+FINISHED 0_0ff_03f_19: 0 parts, left over: 32.1429 states
+FINISHED 0_0ff_03f_19: 0 parts, left over: 30 states

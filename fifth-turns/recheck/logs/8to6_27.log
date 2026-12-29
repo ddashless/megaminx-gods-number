@@ -1,0 +1,50 @@
+0ff>07f>03f N1=129600 N2=208099584 product 2.69697e+13 maxima 14+19=33, T=27
+stage-1 states needing work: 90501, doing 90501
+  2559/90501 x done, 60s, left 0 in 0 x
+  4750/90501 x done, 120s, left 0 in 0 x
+  7078/90501 x done, 180s, left 0 in 0 x
+  9528/90501 x done, 240s, left 0 in 0 x
+  11947/90501 x done, 300s, left 0 in 0 x
+  14723/90501 x done, 361s, left 0 in 0 x
+  17209/90501 x done, 421s, left 0 in 0 x
+  19335/90501 x done, 481s, left 0 in 0 x
+  21922/90501 x done, 541s, left 0 in 0 x
+  24480/90501 x done, 601s, left 0 in 0 x
+  26987/90501 x done, 661s, left 0 in 0 x
+  29475/90501 x done, 721s, left 0 in 0 x
+  32068/90501 x done, 781s, left 0 in 0 x
+  34105/90501 x done, 841s, left 0 in 0 x
+  36090/90501 x done, 901s, left 0 in 0 x
+  38234/90501 x done, 962s, left 0 in 0 x
+  41117/90501 x done, 1022s, left 0 in 0 x
+  43289/90501 x done, 1082s, left 0 in 0 x
+  45919/90501 x done, 1142s, left 0 in 0 x
+  47553/90501 x done, 1202s, left 0 in 0 x
+  49817/90501 x done, 1262s, left 0 in 0 x
+  52470/90501 x done, 1322s, left 0 in 0 x
+  55041/90501 x done, 1382s, left 0 in 0 x
+  57656/90501 x done, 1442s, left 0 in 0 x
+  60024/90501 x done, 1502s, left 0 in 0 x
+  62423/90501 x done, 1562s, left 0 in 0 x
+  64989/90501 x done, 1622s, left 0 in 0 x
+  67391/90501 x done, 1682s, left 0 in 0 x
+  69803/90501 x done, 1742s, left 0 in 0 x
+  72711/90501 x done, 1802s, left 0 in 0 x
+0ff>07f>03f N1=129600 N2=208099584 product 2.69697e+13 maxima 14+19=33, T=27
+stage-1 states needing work: 90501, doing 90501
+resumed: 72711 already finished
+  2448/90501 x done, 60s, left 0 in 0 x
+  4805/90501 x done, 120s, left 0 in 0 x
+  7472/90501 x done, 180s, left 0 in 0 x
+  10014/90501 x done, 240s, left 0 in 0 x
+  12341/90501 x done, 300s, left 0 in 0 x
+  14958/90501 x done, 360s, left 0 in 0 x
+  17267/90501 x done, 420s, left 0 in 0 x
+finished this time 17790 + earlier 72711 = 90501 of 90501
+  d1=9: 6801 x, 8.9 words each, longest word used 11
+  d1=10: 6309 x, 182.7 words each, longest word used 13
+  d1=11: 3522 x, 7667.1 words each, longest word used 15
+  d1=12: 1102 x, 48752.1 words each, longest word used 16
+  d1=13: 56 x, 84696.3 words each, longest word used 16
+nodes 5.45e+08
+RESULT T=27: states left 0 in 0 x, 434s

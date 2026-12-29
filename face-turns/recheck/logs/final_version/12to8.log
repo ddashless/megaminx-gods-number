@@ -1,0 +1,54 @@
+fff>1ff>0ff N1=11692800 N2=160056 product 1.8715e+12 maxima 10+9=19, T=15
+stage-1 states needing work: 9739603, doing 9739603
+  204575/9739603 x done, 60s, left 0 in 0 x
+  423995/9739603 x done, 120s, left 0 in 0 x
+  649029/9739603 x done, 180s, left 0 in 0 x
+  865893/9739603 x done, 240s, left 0 in 0 x
+  1085288/9739603 x done, 300s, left 0 in 0 x
+  1302908/9739603 x done, 360s, left 0 in 0 x
+  1521872/9739603 x done, 420s, left 0 in 0 x
+  1739931/9739603 x done, 480s, left 0 in 0 x
+  1957929/9739603 x done, 540s, left 0 in 0 x
+  2177455/9739603 x done, 600s, left 0 in 0 x
+  2393213/9739603 x done, 660s, left 0 in 0 x
+  2616813/9739603 x done, 720s, left 0 in 0 x
+  2837015/9739603 x done, 780s, left 0 in 0 x
+  3056711/9739603 x done, 840s, left 0 in 0 x
+  3264614/9739603 x done, 900s, left 0 in 0 x
+  3483074/9739603 x done, 960s, left 0 in 0 x
+  3698516/9739603 x done, 1020s, left 0 in 0 x
+  3928657/9739603 x done, 1080s, left 0 in 0 x
+  4151110/9739603 x done, 1140s, left 0 in 0 x
+  4362060/9739603 x done, 1200s, left 0 in 0 x
+  4571676/9739603 x done, 1260s, left 0 in 0 x
+  4785304/9739603 x done, 1320s, left 0 in 0 x
+  4991662/9739603 x done, 1380s, left 0 in 0 x
+  5190839/9739603 x done, 1440s, left 0 in 0 x
+  5395369/9739603 x done, 1500s, left 0 in 0 x
+  5593231/9739603 x done, 1560s, left 0 in 0 x
+  5790067/9739603 x done, 1620s, left 0 in 0 x
+  6003864/9739603 x done, 1680s, left 0 in 0 x
+  6207199/9739603 x done, 1740s, left 0 in 0 x
+  6409266/9739603 x done, 1800s, left 0 in 0 x
+  6625113/9739603 x done, 1860s, left 0 in 0 x
+  6830082/9739603 x done, 1920s, left 0 in 0 x
+  7037614/9739603 x done, 1980s, left 0 in 0 x
+  7256842/9739603 x done, 2040s, left 0 in 0 x
+  7478883/9739603 x done, 2100s, left 0 in 0 x
+  7694771/9739603 x done, 2160s, left 0 in 0 x
+  7917116/9739603 x done, 2220s, left 0 in 0 x
+  8137082/9739603 x done, 2280s, left 0 in 0 x
+  8351400/9739603 x done, 2340s, left 0 in 0 x
+  8571428/9739603 x done, 2400s, left 0 in 0 x
+  8781675/9739603 x done, 2460s, left 0 in 0 x
+  8979814/9739603 x done, 2520s, left 0 in 0 x
+  9177509/9739603 x done, 2580s, left 0 in 0 x
+  9383865/9739603 x done, 2640s, left 0 in 0 x
+  9583486/9739603 x done, 2700s, left 0 in 0 x
+finished this time 9739603 + earlier 0 = 9739603 of 9739603
+  d1=7: 5125524 x, 65.8 words each, longest word used 10
+  d1=8: 4249463 x, 1935.4 words each, longest word used 12
+  d1=9: 364457 x, 27085.4 words each, longest word used 12
+  d1=10: 159 x, 654263.5 words each, longest word used 12
+nodes 1.16e+11
+RESULT T=15: states left 0 in 0 x, 2748s

@@ -1,0 +1,33 @@
+00f>007>003 N1=25945920 N2=2189721600 product 5.68143e+16 maxima 13+17=30, T=26
+stage-1 states needing work: 3749592, doing 3749592
+  137868/3749592 x done, 60s, left 0 in 0 x
+  277806/3749592 x done, 120s, left 0 in 0 x
+  417526/3749592 x done, 180s, left 0 in 0 x
+  556039/3749592 x done, 240s, left 0 in 0 x
+  693950/3749592 x done, 300s, left 0 in 0 x
+  835448/3749592 x done, 360s, left 0 in 0 x
+  974272/3749592 x done, 420s, left 0 in 0 x
+  1110167/3749592 x done, 480s, left 0 in 0 x
+  1243984/3749592 x done, 540s, left 0 in 0 x
+  1378543/3749592 x done, 600s, left 0 in 0 x
+  1508303/3749592 x done, 660s, left 0 in 0 x
+  1632762/3749592 x done, 720s, left 0 in 0 x
+  1765062/3749592 x done, 780s, left 0 in 0 x
+  1898891/3749592 x done, 840s, left 0 in 0 x
+  2032550/3749592 x done, 900s, left 0 in 0 x
+  2168926/3749592 x done, 960s, left 0 in 0 x
+  2307334/3749592 x done, 1020s, left 0 in 0 x
+  2442852/3749592 x done, 1080s, left 0 in 0 x
+  2575541/3749592 x done, 1140s, left 0 in 0 x
+  2707872/3749592 x done, 1200s, left 0 in 0 x
+  2839947/3749592 x done, 1260s, left 0 in 0 x
+  2975023/3749592 x done, 1320s, left 0 in 0 x
+  3113315/3749592 x done, 1380s, left 0 in 0 x
+  3251830/3749592 x done, 1440s, left 0 in 0 x
+  3390879/3749592 x done, 1500s, left 0 in 0 x
+  3529518/3749592 x done, 1560s, left 0 in 0 x
+  3668287/3749592 x done, 1620s, left 0 in 0 x
+finished this time 3749592 + earlier 0 = 3749592 of 3749592
+  d1=11: 3749592 x, 3.3 words each, longest word used 13
+nodes 1.31e+08
+RESULT T=26: states left 0 in 0 x, 1655s (PARTIAL RUN)

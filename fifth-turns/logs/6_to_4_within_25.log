@@ -1,0 +1,15 @@
+part 0 of 1: 55881 prefix states
+prefix class 8: 19062 states, next stage at 18 or more: 26 words
+prefix class 9: 22646 states, next stage at 17 or more: 11591 words
+prefix class 10: 12066 states, next stage at 16 or more: 214582 words
+prefix class 11: 2078 states, next stage at 15 or more: 842435 words
+prefix class 12: 29 states, next stage at 14 or more: 1434608 words
+target 25, symmetry 1
+not shown within 25: 216610; 26:216523 27:87  time 28s
+216610 states over 25
+bursts 8: 126 left 26:126  0s
+bursts 8: 32 left 26:32  0s
+bursts 8: 5 left 26:5  0s
+bursts 24: 0 left  0s
+RESULT 03f->00f within 25: all, 0 left
+FINISHED 1_03f_00f_25: 1 parts, left over: 0 states
